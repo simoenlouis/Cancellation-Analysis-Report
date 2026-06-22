@@ -35,6 +35,8 @@ Based on statistical model outputs and **SHAP** (SHapley Additive exPlanations) 
 
 * **Impact Direction:** **Negative Correlation (-)**
 * **Analysis:** Nuzla (guest) behavior shows that **reservations requesting or securing a garage/parking space have a lower probability of cancellation.** Guaranteeing a parking space offers substantial peace of mind, especially for road-trippers and traveling professionals, thereby locking in their reservation.
+<img width="801" height="940" alt="image" src="https://github.com/user-attachments/assets/a124ec1b-accb-4816-8a46-382cd8710b0d" />
+<img width="919" height="568" alt="image" src="https://github.com/user-attachments/assets/871f78fc-bf87-47f2-9f0a-6c20f22d8540" />
 
 ---
 
@@ -112,3 +114,8 @@ Crucially, this structural integration caused zero degradation to the global hea
 ### 🎯 Technical Conclusion:
 
 The **Voting Classifier** is formally selected as the production-grade architecture for this project. It functions as a fail-safe engineering solution—neutralizing the individual operational weaknesses of LightGBM and XGBoost to hand management an optimized, dual-engine framework that maximizes occupancy protection (Recall) while maintaining elite forecasting precision.
+<img width="548" height="455" alt="image" src="https://github.com/user-attachments/assets/2f017807-6574-497e-9641-bea1dc32c3ef" />
+<img width="548" height="455" alt="image" src="https://github.com/user-attachments/assets/1bca8d63-b1a8-42d5-a673-e041bf590f4f" />
+<img width="548" height="455" alt="image" src="https://github.com/user-attachments/assets/5767f422-3642-4a08-b7f3-f9cdfd22c3e8" />
+
+
